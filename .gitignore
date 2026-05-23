@@ -1,0 +1,13 @@
+# Ignore the local database folder completely
+DB/
+
+# Ignore backend build outputs and user settings
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+
+# Ignore frontend dependencies and builds
+**/node_modules/
+**/dist/
+**/build/
